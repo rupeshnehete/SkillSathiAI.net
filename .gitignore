@@ -1,0 +1,20 @@
+.vs/
+**/.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+.vscode/
+*.user
+*.suo
+appsetting.json
+appsetting.Development.json
+# Configuration files containing secrets
+appsettings.json
+appsettings.Development.json
+
+# Uploaded files
+Uploads/
+
+# System files
+.DS_Store
